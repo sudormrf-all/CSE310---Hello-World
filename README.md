@@ -12,6 +12,5 @@ The programming language used in this project was Python. The program was writte
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
 * [Python Built-in Functions Documentation](https://docs.python.org/3/library/functions.html#print)
 * [Quick Start Guide for Python in VS Code](https://code.visualstudio.com/docs/python/python-quick-start)
